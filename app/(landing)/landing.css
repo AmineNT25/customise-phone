@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f0efe9;
+  --color-ink: #1a1714;
+  --color-ink-soft: rgba(26, 23, 20, 0.56);
+  --color-accent: #14b8a6;
+
+  --font-sans: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, "JetBrains Mono", monospace;
+}
